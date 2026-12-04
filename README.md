@@ -1,4 +1,4 @@
-# Tríade Digital
+# Tríade Digital - Acompanhamento Escolar
 ## Projeto 10 — Plataforma Unificada de Acompanhamento Escolar
 
 Aplicação web acadêmica para apoiar o acompanhamento da rotina escolar, reunindo informações de estudantes, turmas, frequência, comunicados e indicadores em um único ambiente.
